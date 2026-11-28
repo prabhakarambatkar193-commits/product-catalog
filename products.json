@@ -1,0 +1,10 @@
+[
+  { "name": "Wireless Mechanical Keyboard", "price": 3499, "category": "Electronics" },
+  { "name": "Ergonomic Wireless Mouse", "price": 1299, "category": "Electronics" },
+  { "name": "USB-C Multiport Hub", "price": 1899, "category": "Electronics" },
+  { "name": "Clean Code Handbook", "price": 799, "category": "Books" },
+  { "name": "JavaScript Patterns Guide", "price": 949, "category": "Books" },
+  { "name": "Insulated Stainless Bottle", "price": 699, "category": "Home & Kitchen" },
+  { "name": "Ceramic Pour-Over Coffee Dripper", "price": 1150, "category": "Home & Kitchen" },
+  { "name": "Canvas Desk Organizer", "price": 549, "category": "Stationery" }
+]
